@@ -1,0 +1,3 @@
+PHP forms exercise
+Create a POST form and read values from $_POST.
+Validate values before saving them.

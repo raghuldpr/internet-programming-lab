@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Blog</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/blog.js" defer></script>
+</head>
+<body>
+<header><div class="wrap heading">
+<div class="brand"><span class="brand-mark" aria-hidden="true">TB</span><div><p>CSA45 · Set 10 · Question 1</p><h1>Travel Blog</h1></div></div>
+</div></header>
+<nav aria-label="Main navigation"><div class="wrap links">
+<a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#guides">Travel guides</a><a href="#food">Food experiences</a><a href="#culture">Cultural insights</a>
+</div></nav>
+<main class="wrap">
+<section id="browse">
+<h2>Featured and recent articles</h2>
+<form id="filter" class="filters">
+<label>Location <select id="location"><option value="">All locations</option><option>Ooty</option><option>Madurai</option><option>Puducherry</option></select></label>
+<label>Topic <select id="topic"><option value="">All topics</option><option>Destinations</option><option>Travel guides</option><option>Food experiences</option><option>Cultural insights</option></select></label>
+<button>Filter</button><button type="reset" class="secondary">Clear</button>
+</form>
+<div class="table"><table><thead><tr><th>Article</th><th>Location</th><th>Topic</th><th>Published</th></tr></thead><tbody id="articles"></tbody></table></div>
+</section>
+<section id="map-section">
+<h2>Places visited</h2>
+<p>Choose a marker on the schematic map to see the related articles.</p>
+<div id="destination-map" aria-label="Local schematic map of visited destinations">
+<span>Nilgiri hills</span><span>Eastern plains</span><span>Bay of Bengal</span>
+<button data-place="Ooty">Ooty</button><span>Central Tamil Nadu</span><button data-place="Puducherry">Puducherry</button>
+<span>Western Ghats</span><button data-place="Madurai">Madurai</button><span>East coast</span>
+</div>
+</section>
+<section id="story" hidden>
+<h2 id="story-title"></h2>
+<article>
+<p id="story-meta"></p>
+<div id="story-copy"></div>
+<h3>Gallery</h3>
+<div id="gallery" class="gallery"></div>
+</article>
+</section>
+<section id="discussion" hidden>
+<h2>Reader comments and questions</h2>
+<div id="reader-posts"></div>
+<form id="comment-form">
+<div class="fields"><label>Your name <input name="name" maxlength="60" required></label>
+<label>Type <select name="kind"><option>Comment</option><option>Question</option></select></label>
+<label>Message <textarea name="message" rows="3" maxlength="600" required></textarea></label></div>
+<button type="submit">Post</button>
+<p id="comment-status" role="status"></p>
+</form>
+</section>
+<dialog id="slideshow" aria-labelledby="slide-caption">
+<figure><img id="slide-image" src="assets/images/ooty.jpg" alt=""><figcaption id="slide-caption"></figcaption></figure>
+<button id="prev" type="button" class="secondary">Previous</button>
+<button id="next" type="button">Next</button>
+<button id="close" type="button" class="secondary">Close</button>
+</dialog>
+</main>
+<footer><div class="wrap">Travel Blog · CSA45 · Set 10 · Question 1</div></footer>
+</body>
+</html>

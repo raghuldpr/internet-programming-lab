@@ -1,0 +1,8 @@
+IJSSE sample manuscript template
+Title
+Authors and affiliations
+Abstract and keywords
+Introduction
+Method
+Results
+References
